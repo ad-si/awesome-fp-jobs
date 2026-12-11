@@ -215,6 +215,7 @@ Newsletters that include job postings:
 
 ### Job Boards
 
+- [CareerBoom](https://careerboom.ai) - AI career agent that searches jobs, tailors ATS resumes and cover letters, and applies with your approval.
 - [Functional Works]
 - [OCaml Jobs]
 - [Rust - Who's Hiring?]
